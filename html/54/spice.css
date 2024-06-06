@@ -1,0 +1,85 @@
+body {
+    max-width: 85%;
+    margin: auto;
+}
+
+html {
+    font-family: fantasy;
+}
+
+header {
+    background-color: black;
+    font-size: 3.2em;
+}
+
+header h1 {
+    color: rgb(243, 19, 19);
+    text-shadow: 3.5px -2.5px 4px rgba(191, 131, 214);
+    -webkit-text-stroke: .0005em rgb(10, 10, 10);
+    transform: skew(-6deg, 0deg);
+    letter-spacing: .5px;
+    text-align: center;
+    margin-top: 24px;
+    margin-bottom: 0px;
+}
+
+nav {
+    font-family: Tahoma;
+    font-size: larger;
+    background-color: rgba(152, 74, 224, 0.39);
+    border-bottom: 1px solid black;
+    text-align: center;
+    line-height: 30px;
+}
+
+h2,
+h3 {
+    text-transform: uppercase;
+    font-weight: lighter;
+    text-align: center;
+}
+
+#price {
+    text-shadow: 1px 1px 4px violet;
+}
+
+h4 {
+    font-family: Tahoma;
+    text-transform: inherit;
+    font-weight: bold;
+    text-align: center;
+}
+
+section h2 {
+    font-size: x-large;
+    border: 1px solid black;
+}
+
+article p {
+    font-family: Tahoma;
+    font-style: normal;
+    line-height: 20px;
+    text-align: justify;
+}
+
+img {
+    box-sizing: border-box;
+    border: .5px solid black;
+    border-radius: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a img,
+#center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+a:hover {
+    text-decoration: underline;
+}
