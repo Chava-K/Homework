@@ -28,6 +28,7 @@ nav {
     font-size: larger;
     background-color: rgba(152, 74, 224, 0.39);
     border-bottom: 1px solid black;
+    margin-bottom: 24px;
     text-align: center;
     line-height: 30px;
 }
@@ -39,10 +40,6 @@ h3 {
     text-align: center;
 }
 
-#price {
-    text-shadow: 1px 1px 4px violet;
-}
-
 h4 {
     font-family: Tahoma;
     text-transform: inherit;
@@ -50,16 +47,15 @@ h4 {
     text-align: center;
 }
 
-section h2 {
-    font-size: x-large;
-    border: 1px solid black;
-}
-
 article p {
     font-family: Tahoma;
     font-style: normal;
     line-height: 20px;
     text-align: justify;
+}
+
+#price {
+    text-shadow: 1px 1px 4px violet;
 }
 
 img {
@@ -76,10 +72,25 @@ a {
 a img,
 #center {
     display: block;
-    margin-left: auto;
-    margin-right: auto;
+    margin: auto;
 }
 
 a:hover {
     text-decoration: underline;
+}
+
+section {
+    border: 1px solid black;
+    margin-bottom: 24px;
+}
+
+section img {
+    max-height: 300px;
+}
+
+section h2 {
+    font-size: x-large;
+    border-bottom: 1px solid black;
+    padding-bottom: 18px;
+    line-height: 0px;
 }
