@@ -1,0 +1,93 @@
+body {
+    max-width: 85%;
+    margin: auto;
+    margin-top: 11.3em;
+}
+
+html {
+    font-family: fantasy;
+}
+
+header {
+    background-image: url(images/black\ Back.jpg);
+    position: fixed;
+    top: 0px;
+    width: 85%;
+}
+
+nav {
+    font-family: Tahoma;
+    font-size: 20px;
+    background-color: rgb(240, 78, 78);
+    border: 1px solid black;
+    text-align: center;
+    line-height: 30px;
+
+}
+
+h2,
+h3 {
+    text-transform: uppercase;
+    font-weight: lighter;
+    text-align: center;
+}
+
+h4 {
+    font-family: Tahoma;
+    text-transform: inherit;
+    font-weight: bold;
+    text-align: center;
+}
+
+article p {
+    font-family: Tahoma;
+    font-style: normal;
+    line-height: 20px;
+    text-align: justify;
+}
+
+#price {
+    text-shadow: 1px 1px 4px violet;
+}
+
+img {
+    box-sizing: border-box;
+    border: .5px solid black;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a img,
+.center {
+    display: block;
+    margin: auto;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+section {
+    border: 1px solid black;
+    margin-bottom: 24px;
+}
+
+section img {
+    max-height: 300px;
+}
+
+section h2 {
+    font-size: x-large;
+    border-bottom: 1px solid black;
+    padding-bottom: 18px;
+    line-height: 0px;
+}
+
+#logo {
+    width: 150px;
+    box-sizing: border-box;
+    padding: 15px;
+}
