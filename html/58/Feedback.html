@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="spice.css" rel="stylesheet" />
+    <link rel="icon" href="images/logo.png">
+    <title>Feedback</title>
+    <style>
+        body {
+            max-width: 85%;
+            margin-top: 200px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+        }
+
+        .rating label {
+            display: inline-block;
+            width: 20px;
+            text-align: center;
+        }
+
+        input[type *="submit"] {
+            background-color: black;
+            color: white;
+            font-family: 'Tahoma';
+            width: 90px;
+            margin: 14px;
+        }
+
+        input[type *="submit"]:hover {
+            color: rgb(240, 78, 78);
+        }
+
+        ::placeholder {
+            font-family: 'Tahoma';
+            letter-spacing: .5px;
+            padding: 3px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.png" id="logo" class="center">
+
+        <nav>
+            <a href="index.html">Back to Home</a>
+        </nav>
+    </header>
+
+    <form method="post">
+        <label>First Name <input type="text" name="First Name" required></label>
+        <label>Last Name <input type="text" name="Last Name" required></label>
+        <label>Email<input type="email" name="Email Address" required></label>
+        <label>Phone Number <input type="tel" name="Phone"></label>
+        <label class="rating">Customer Service
+            <div>
+                <label><input type="radio" name="Customer Service Rating" value="1">
+                    1</label>
+
+                <label><input type="radio" name="Customer Service Rating" value="2">
+                    2</label>
+
+                <label><input type="radio" name="Customer Service Rating" value="3">
+                    3</label>
+
+                <label><input type="radio" name="Customer Service Rating" value="4">
+                    4</label>
+
+                <label><input type="radio" name="Customer Service Rating" value="5">
+                    5</label>
+            </div>
+        </label>
+        <label> My Overall Experience at Spice <input type="range" step="20" name="Experience"></label>
+        <label> Comments <textarea name="Comments"
+                placeholder="Please share your experience dining with us. Your feedback helps us improve!"></textarea></label>
+
+        <input type="submit">
+    </form>
+</body>
+
+</html>
