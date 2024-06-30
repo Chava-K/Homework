@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: grid;
+            grid-template: repeat(40, 20px)/repeat(40, 20px);
+            
+        }
+
+        div:nth-child(1) {
+            background-color: red;
+            grid-column: 16/26;
+            grid-row: 1/21;
+        }
+
+        div:nth-child(2) {
+            background-color: purple;
+            grid-column: 20/41;
+            grid-row: 16/26;
+        }
+
+        div:nth-child(3) {
+            background-color: maroon;
+            grid-column: 16/26;
+            grid-row: 21/41;
+        }
+
+        div:nth-child(4) {
+            background-color: green;
+            grid-column: 1/21;
+            grid-row: 16/26;
+        }
+
+        div:nth-child(5) {
+            grid-area: 16/16/21/21;
+            background-color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+</body>
+
+</html>
