@@ -1,0 +1,208 @@
+html {
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+
+body {
+    display: grid;
+    grid-template-columns: 1fr 80% 1fr;
+    margin: 0;
+    margin-bottom: 3em;
+
+}
+
+article,
+table,
+div,
+form,
+main {
+    grid-column-start: 2;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    line-height: 0px;
+}
+
+
+a {
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+.company {
+    background-color: rgba(128, 128, 128, 0.329);
+    text-align: center;
+    padding: 1.7em;
+    margin-top: 3em;
+    border-radius: 0px 0px 5px 5px;
+}
+
+h1 {
+    text-transform: uppercase;
+}
+
+h2>span {
+    font-style: italic;
+}
+
+h2+h3 {
+    font-weight: lighter;
+}
+
+
+div>h2 {
+    text-align: center;
+}
+
+.leftAlign {
+    text-align: left;
+}
+
+hr {
+    display: none;
+}
+
+img,
+video {
+    width: 100%;
+    z-index: 1;
+
+}
+
+div {
+    text-align: justify;
+}
+
+form {
+    background-color: rgba(128, 128, 128, 0.329);
+    text-align: center;
+    padding: 1em;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+input:not(.submit) {
+    box-shadow: 3px 3px 1px black, -3px -3px 1px gray;
+    border-radius: 5px;
+    border: 0px;
+    margin: 3px;
+}
+
+.submit {
+    margin-top: 5px;
+    border: 0px;
+    padding: 3px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 1px black
+}
+
+label {
+    display: flex;
+    justify-content: center;
+
+}
+
+table {
+    display: block;
+    overflow-x: auto;
+    border-collapse: collapse;
+
+}
+
+tbody tr:nth-child(odd) {
+    background-color: rgb(221, 228, 248);
+}
+
+tbody tr:hover {
+    background-color: cornflowerblue;
+}
+
+td:last-of-type {
+    color: red;
+}
+
+td,
+th {
+    border: 2px solid black;
+}
+
+td {
+    text-align: right;
+}
+
+td:first-of-type {
+    font-weight: bold;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    color: white;
+}
+
+nav,
+footer {
+    padding-left: 10%;
+    background-color: black;
+    width: 100%;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    margin-inline-start: 0;
+    box-sizing: border-box;
+    z-index: 3;
+
+}
+
+li {
+    list-style-type: none;
+    display: inline;
+}
+
+ul {
+    padding-inline-start: 0px;
+}
+
+@media (800px<=width) {
+
+
+    main {
+        display: flex;
+    }
+
+    table {
+        display: block;
+        margin: auto;
+        overflow-x: auto;
+
+    }
+
+    main div {
+        margin: 6px;
+    }
+
+
+
+    hr {
+        display: inline;
+    }
+}
+
+@media(width>=1000px) {
+    label {
+        display: inline;
+        padding: 2px;
+    }
+}
