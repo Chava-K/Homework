@@ -1,0 +1,2 @@
+- 2/4 nav links were slightly off
+- my form didn't contain the action attribute-didn't understand the directions
