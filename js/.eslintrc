@@ -1,0 +1,14 @@
+{
+  "extends": "eslint:recommended",
+  "rules": {
+    "semi": [
+      "error",
+      "always"
+    ],
+    "no-var": "error"
+  },
+  "env": {
+    "browser": true,
+    "es6": true
+  }
+}
