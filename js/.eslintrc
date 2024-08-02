@@ -5,7 +5,9 @@
       "error",
       "always"
     ],
-    "no-var": "error"
+    "no-var": "error",
+    "eqeqeq":"error",
+    "wrap-iife":"error"
   },
   "env": {
     "browser": true,
