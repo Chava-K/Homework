@@ -6,11 +6,14 @@
       "always"
     ],
     "no-var": "error",
-    "eqeqeq":"error",
-    "wrap-iife":"error"
+    "eqeqeq": "error",
+    "wrap-iife": "error"
   },
   "env": {
     "browser": true,
     "es6": true
+  },
+  "parserOptions": {
+    "ecmaVersion": 2017
   }
 }
