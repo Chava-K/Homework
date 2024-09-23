@@ -1,0 +1,26 @@
+[
+    {
+        "name": "El Hanaar Hazeh",
+        "id": 1,
+        "picture": "media/ElHanaar.png",
+        "video": "media/El Hanaar Hazeh.mp4"
+    },
+    {
+        "name": "Ivri",
+        "id": 2,
+        "picture": "media/Ivri.png",
+        "video": "media/ivri.mp4"
+    },
+    {
+        "name": "Kol Zman ",
+        "id": 3,
+        "picture": "media/kol zman.png",
+        "video": "media/kolzman.mp4"
+    },
+    {
+        "name": "Yesh Tikvah",
+        "id": 4,
+        "picture": "media/YeshTikvah.png",
+        "video": "media/yesh tikvah.mp4"
+    }
+]

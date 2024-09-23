@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube</title>
+    <style>
+        .has-video {
+            display: none;
+
+        }
+
+        .no-video {
+            display: none;
+        }
+
+        .videoList {
+            box-sizing: border-box;
+            display: inline-block;
+            width: 35%;
+            cursor: pointer;
+        }
+
+        video {
+            box-sizing: border-box;
+            width: 60%;
+            position: fixed;
+            top: 13;
+            margin-left: 2.5%;
+        }
+
+        div.video {
+            border: 2px solid black;
+            display: flex;
+            margin-bottom: .5em;
+        }
+
+        div.video span {
+            align-content: center;
+            margin: auto;
+        }
+
+        span:hover {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>PCS YouTube</h1>
+    </header>
+    <div class="videoList"></div>
+
+    <span class="has-video">
+        <video controls />
+    </span>
+
+    <div class="no-video">
+        <h5 id="error">No Video Found</h5>
+    </div>
+    <script src="jquery-3.7.1.min.js"></script>
+    <script src="hw.js"></script>
+</body>
+
+</html>
