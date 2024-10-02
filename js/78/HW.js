@@ -1,5 +1,4 @@
 /*global google*/
-//set image as marker,zoom in on click
 (async function () {
     'use strict';
     const { Map } = await google.maps.importLibrary("maps");
@@ -13,7 +12,10 @@
     const bounds = new google.maps.LatLngBounds();
 
     const myUsername = 'chavi2024';
-    const startPosition = { lat: 40.63153392328001, lng: -98.04023538786245 };
+    const startPosition = {
+        lat: 40.63153392328001,
+        lng: -98.04023538786245
+    };
 
     const map = new Map(
         document.querySelector('#map'), {
@@ -60,7 +62,6 @@
             }
         });
     }
-
     function clear() {
         markers.forEach(m => {
             m.setMap(null);
@@ -70,9 +71,13 @@
     }
 
     submitted.addEventListener('click', async () => {
+
         try {
             clear();
-            const search = await fetch(`http://api.geonames.org/wikipediaSearch?q=${input.value}&maxRows=10&username=${myUsername}&type=json`);
+            if (!input.value) {
+                throw new Error();
+            }
+            const search = await fetch(`http://api.geonames.org/wikipediaSearch?q=${input.value}&maxRows=50&username=${myUsername}&type=json`);
             const searchData = await search.json();
             if (!search.ok) {
                 throw new Error(`${search.status} - ${search.statusText} - ${searchData.message}`);
