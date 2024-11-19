@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+        }
+
+        #theCanvas {
+            display: block;
+            border: 1px solid black;
+            margin: auto;
+        }
+
+        .gameOver {
+            margin: auto;
+            border: 1px solid black;
+            background-color: red;
+            text-align: center;
+            width: 50%;
+            height: 25%;
+            position: absolute;
+            top: 25%;
+            left: 25%;
+        }
+
+        .button {
+            margin: auto;
+            display: block;
+            margin-bottom: .3em;
+            width: 38%;
+        }
+
+        .div {
+            box-sizing: border-box;
+            background-color: red;
+            border: 6px solid black;
+            padding: 1em;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="theCanvas"></canvas>
+    <script src="hw.js"></script>
+</body>
+
+</html>
