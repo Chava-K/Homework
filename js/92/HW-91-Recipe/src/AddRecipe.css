@@ -1,0 +1,16 @@
+
+
+form {
+    border: .1em solid black;
+    padding-bottom: 1em;
+    text-align: center;
+
+
+}
+form div {
+    padding: .5em;
+    text-align: start;
+    width: 100%;
+}
+
+
