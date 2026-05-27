@@ -1,15 +1,15 @@
-import React, { Component } from 'react';
+import { useState } from 'react';
 import Recipe from './Recipe';
 import RecipeList from './RecipeList';
 import AddRecipeForm from './AddRecipeForm';
 
 
-export default class App extends Component {
-  state = {
+export default function App(props) {
+  const [state, setState] = useState({
     recipes: [],
     selectedRecipe: 1,
     showAddForm: false
-  }
+  });
 
   async componentDidMount() {
     try {
@@ -18,7 +18,7 @@ export default class App extends Component {
         throw new Error(`${r.status} - ${r.statusText}`);
       }
       const recipes = await r.json();
-      this.setState({
+      setState({
         recipes
       });
     } catch (e) {
@@ -27,31 +27,31 @@ export default class App extends Component {
   }
 
   recipeSelected = index => {
-    this.setState({
+    setState({
+      ...state,
       selectedRecipe: index
     });
   }
 
   handleAddRecipe = () => {
-    this.setState({
-      showAddForm: !this.state.showAddForm
+    setState({
+      ...state,
+      showAddForm: !state.showAddForm
     })
   }
 
-  render() {
-    const { recipes, selectedRecipe, showAddForm } = this.state;
-    const recipeJsx = recipes.length ? <Recipe recipe={recipes[selectedRecipe]} /> : <div>loading...</div>;
-    const addRecipe = showAddForm ? <AddRecipeForm /> : null
+  const { recipes, selectedRecipe, showAddForm } = state;
+  const recipeJsx = recipes.length ? <Recipe recipe={recipes[selectedRecipe]} /> : <div>loading...</div>;
+  const addRecipe = showAddForm ? <AddRecipeForm /> : null
 
-    return (
-      <div className="container text-center">
-        <h1>PCS Recipes</h1>
-        <RecipeList recipes={recipes} recipeSelectedHandler={this.recipeSelected} />
-        <button onClick={this.handleAddRecipe}> {showAddForm ? "Hide Form" : "Add Recipe"}</button>
-        {addRecipe}
-        <hr />
-        {recipeJsx}
-      </div>
-    )
-  }
+  return (
+    <div className="container text-center">
+      <h1>PCS Recipes</h1>
+      <RecipeList recipes={recipes} recipeSelectedHandler={recipeSelected} />
+      <button onClick={handleAddRecipe}> {showAddForm ? "Hide Form" : "Add Recipe"}</button>
+      {addRecipe}
+      <hr />
+      {recipeJsx}
+    </div>
+  )
 }
