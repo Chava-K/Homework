@@ -1,0 +1,25 @@
+header{
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+
+}
+
+ul {
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+}
+
+
+a:hover {
+    color: darkturquoise;
+    text-decoration: underline;
+}
+
+a.active {
+    text-decoration: underline;
+}
