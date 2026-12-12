@@ -28,10 +28,10 @@ export default function App() {
         background color: <input type="color"
           value={state.backgroundColor} name="backgroundColor" onChange={handleChange} />
         font <select value={state.font} name="font" onChange={handleChange}>
-          <option value="">serif</option>
-          <option value="">sans-serif</option>
-          <option value="">monospace</option>
-          <option value="">fantasy</option>
+          <option value="serif">serif</option>
+          <option value="sans-serif">sans-serif</option>
+          <option value="monospace">monospace</option>
+          <option value="fantasy">fantasy</option>
         </select>
       </form>
       <h1 >PCS</h1>
